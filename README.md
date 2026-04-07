@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi! This profile is currently under construction. But, here's the TLDR:
+
+- Fullstack software engineer, 3+ yoe and counting
+- Masters in Engineering Management.. I really like the people part of my job
+- Background is in construction.. I helped build Grand Central Madison
+- I may not know everything, but I'm certainly willing to learn
+- Most of my professional experience is using TypeScript and C#/.NET, but programming is mostly language agnostic anyway (my hot take)
 
 <!--
 **ericamarroquin/ericamarroquin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
